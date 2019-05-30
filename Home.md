@@ -1,0 +1,2 @@
+# Better Taxes
+Hi! Welcome to the Better Taxes wiki. This wiki is intended to help you modify all aspects of Better Taxes, including making your own config file and adding support for your own mods. See the bar on the side.
