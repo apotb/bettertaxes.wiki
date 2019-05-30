@@ -1,4 +1,3 @@
-# Config File Format
 The config file is written in JSON and has 4 fields, which are elaborated on below.
 Make sure you always backup your custom configs.
 ## TaxRates
