@@ -1,4 +1,3 @@
-# Adding Support for Your Mod
 If you are a mod author and would like to add support for your mod into Better Taxes, you can use Mod.Call to achieve just this. For this article to make sense, you should skim through the [Config File Format](https://github.com/atenfyr/bettertaxes/wiki/Config-File-Format) first.
 
 Here's a code snippet to give you an idea:
