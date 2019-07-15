@@ -16,7 +16,7 @@ if (betterTaxes != null)
 }
 ```
 
-There are four "methods" supported by BetterTaxes, each of which can be called by specifying the name of the method in the first parameter of Mod.Call:
+There are seven "methods" supported by BetterTaxes, each of which can be called by specifying the name of the method in the first parameter of Mod.Call:
 - `AddList` adds a new list that can be used by the config file if the mod in question is installed. The only parameter is the name of the list. If a list already exists with the name requested, the old list will be replaced with the new list; as such, you should make the name of your list unique to your mod to avoid another mod accidentally overriding your list.
 - `AddKey` adds a new key to a list that can be used by the config file if the mod in question is installed. The second parameter of Mod.Call here is the name of the list, the third parameter is the name of the condition, and the fourth parameter is a delegate which returns a boolean that represents whether or not the condition evaluates to true. If a condition already exists with the name requested under the list specified, the new condition will replace the old condition. If the list in question does not exist, this method will call `AddList` before performing any actions.
 - `AddStatement` forcefully adds a new statement to the config file's `TaxRates` field. The second parameter is the statement to add to the config file, and the third is the rent measured in copper coins to map to the statement. If the statement is already present in the config file, this call will be ignored.
