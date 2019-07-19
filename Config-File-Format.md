@@ -5,7 +5,7 @@ Make sure you always backup your custom configs.
 - A statement can either be just a single key, or can be separated by [logic gates](#logic-gates), which work together to combine the results of each key to determine the value of the statement itself. Each key evaluates to "true" or "false" based on what said key is looking for; for example, `Base.crimson` would return true if the world generated with crimson and false if it didn't.
 - The statement with the highest coin value that evaluates to true is the one whose corresponding coin value is put into effect.
 - Each key consists of a list and a condition, separated by a period. For example, given the key `Base.crimson`, `Base` is the list, and `crimson` is the condition.
-- There are three built-in lists: `Base`, `Calamity`, and `Thorium`. The `Calamity` and `Thorium` lists will always return false regardless of the condition if the corresponding mod is not enabled.
+- There are four built-in lists: `Base`, `Invasion` `Calamity`, and `Thorium`. The `Calamity` and `Thorium` lists will always return false regardless of the condition if the corresponding mod is not enabled.
 - Here is a list of every single key with the list `Base`:
     - `Base.always`: Always set to true. Use this for a "default value."
     - `Base.never`: Always set to false.
@@ -17,6 +17,11 @@ Make sure you always backup your custom configs.
     - `Base.moonlord`: The Moon Lord has been defeated.
     - `Base.expert`: The world is in expert mode.
     - `Base.crimson`: The world generated with crimson.
+- Here is a list of every single key with the list `Invasion`:
+    - `Invasion.goblins`: The Goblin Army has been defeated.
+    - `Invasion.frost`: The Frost Legion has been defeated.
+    - `Invasion.pirates`: The Pirate Invasion has been defeated.
+    - `Invasion.martians`: Martian Madness has been defeated.
 - Here is a list of every single key with the list `Calamity`:
     - `Calamity.cryogen`: Cryogen has been defeated.
     - `Calamity.leviathan`: The Leviathan has been defeated.
@@ -51,7 +56,7 @@ Make sure you always backup your custom configs.
     - `not (Base.expert and Thorium.coznix)`
     - `not (Base.crimson and not (Thorium.coznix or Base.moonlord))`
 ### Custom Mod Support (Exception to the List/Condition format)
-- If you would like to use a flag from another mod, the following format is used instead of the standard list/condition format: `<mod name>.<mod world>.<field>`
+- If you would like to use a flag from another mod which does not have native support for Better Taxes, the following format is used instead of the standard list/condition format: `<mod name>.<mod world>.<field>`
 - For example, `CalamityMod.CalamityWorld.downedDoG` would evaluate to true once the Devourer of Gods has been defeated, and this would be what you would use if the Calamity list did not exist.
 - This alternative format is still compatible with logic gates.
 - You may need to look inside the source code of the mod you wish to retrieve values from in order to determine the name of the mod's world and the name of the field you wish to check.
