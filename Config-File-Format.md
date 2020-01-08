@@ -61,7 +61,7 @@ Make sure you always backup your custom configs.
 - This alternative format is still compatible with logic gates.
 - You may need to look inside the source code of the mod you wish to retrieve values from in order to determine the name of the mod's world and the name of the field you wish to check.
 ### Adding Support in Your Mod
-- If you are a mod author, you may also employ the usage of Mod.Call in order to add built-in support for your mod. See [Adding Support for Your Mod](https://github.com/atenfyr/bettertaxes/wiki/Adding-Support-for-Your-Mod).
+- If you are a mod author, you may also employ the usage of Mod.Call in order to add built-in support for your mod. See [the BetterTaxesAPI.cs file](https://github.com/atenfyr/bettertaxes/blob/master/BetterTaxesAPI.cs).
 ## TimeBetweenPaychecks
 - This field corresponds to the amount of time in seconds that is separated between paychecks, or when money is contributed to the Tax Collector's "storage." In vanilla Terraria, this is 60 seconds. Note that when the Enchanted Sundial is active, one second corresponds to what would otherwise be a minute.
 ## MoneyCap
