@@ -55,11 +55,6 @@ Make sure you always backup your custom configs.
     - `Base.expert and Base.mechAll and Base.crimson`
     - `not (Base.expert and Thorium.coznix)`
     - `not (Base.crimson and not (Thorium.coznix or Base.moonlord))`
-### Custom Mod Support (Exception to the List/Condition format)
-- If you would like to use a flag from another mod which does not have native support for Better Taxes, the following format is used instead of the standard list/condition format: `<mod name>.<mod world>.<field>`
-- For example, `CalamityMod.CalamityWorld.downedDoG` would evaluate to true once the Devourer of Gods has been defeated, and this would be what you would use if the Calamity list did not exist.
-- This alternative format is still compatible with logic gates.
-- You may need to look inside the source code of the mod you wish to retrieve values from in order to determine the name of the mod's world and the name of the field you wish to check.
 ### Adding Support in Your Mod
 - If you are a mod author, you may also employ the usage of Mod.Call in order to add built-in support for your mod. See [the BetterTaxesAPI.cs file](https://github.com/atenfyr/bettertaxes/blob/master/BetterTaxesAPI.cs).
 ## TimeBetweenPaychecks
