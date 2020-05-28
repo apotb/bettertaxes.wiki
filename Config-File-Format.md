@@ -1,7 +1,7 @@
-The config file is written in JSON and has 7 fields, which are elaborated on below.
+The config file is written in JSON and has 6 fields, which are elaborated on below.
 Make sure you always backup your custom configs.
 ## TaxRates
-- This field is a dictionary which maps statements composed of "keys" to the amount of money given per paycheck represented in copper coins.
+- This field maps statements composed of "keys" to the amount of money given per paycheck represented in copper coins.
 - A statement can either be just a single key, or can be separated by [logic gates](#logic-gates), which work together to combine the results of each key to determine the value of the statement itself. Each key evaluates to "true" or "false" based on what said key is looking for; for example, `Base.crimson` would return true if the world generated with crimson and false if it didn't.
 - The statement with the highest coin value that evaluates to true is the one whose corresponding coin value is put into effect.
 - Each key consists of a list and a condition, separated by a period. For example, given the key `Base.crimson`, `Base` is the list, and `crimson` is the condition.
@@ -43,7 +43,7 @@ Make sure you always backup your custom configs.
     - `Thorium.lich`: The Lich has been defeated.
     - `Thorium.abyssion`: Abyssion, The Forgotten One has been defeated.
     - `Thorium.ragnarok`: The Ragnarök has been defeated.
-- Note that all conditions that existed before BetterTaxes 2.0.0 will still work with current versions of BetterTaxes.
+- Note that most conditions that existed before BetterTaxes 2.0.0 will still work with current versions of BetterTaxes.
 ### Logic Gates
 - Multiple keys can be separated by a logic gate inside the same statement with "and," "or", and "not."
 - `Not` gates are always parsed before `and` gates and `or` gates, and `and` and `or` gates are parsed in the order they are written. You can use parentheses inside of your statement to circumvent this.
@@ -66,6 +66,4 @@ Make sure you always backup your custom configs.
 ## AddCustomDialog
 - This field is a boolean (true or false) which corresponds to whether or not the new lines of dialog should be added to the Tax Collector's dialog pool. This is the only field that is not synced between the server and the client.
 ## EnableAutoCollect
-- This field corresponds to whether or not the Tax Collector will automatically placed stored money into any personal storage tile in his room at midnight.
-## IsFlexible
-- This field is a boolean (true or false) which corresponds to whether or not this config file is subject to changes made by the mod. If you plan on inserting your own values into this config file, this should be set to false. Keep in mind that setting this to false will not allow the mod to make changes to your config file, such as adding fields presented by other mods.
+- This field corresponds to whether or not the Tax Collector will automatically placed stored money into any personal storage item in his room at midnight.
