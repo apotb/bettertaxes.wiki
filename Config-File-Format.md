@@ -33,8 +33,8 @@ Make sure you always backup your custom configs.
     - `Calamity.dog`: The Devourer of Gods has been defeated.
     - `Calamity.yharon`: Yharon has been defeated.
     - `Calamity.scal`: Supreme Calamitas has been defeated.
-    - `Calamity.revenge`: The world is in revengeance mode.
-    - `Calamity.death`: The world is in death mode.
+    - `Calamity.revenge`: The world is in Revengeance mode.
+    - `Calamity.death`: The world is in Death mode.
 - Here is a list of every single key with the list `Thorium`:
     - `Thorium.patchwerk`: Patch Werk has been defeated.
     - `Thorium.bloom`: Corpse Bloom has been defeated.
@@ -42,7 +42,7 @@ Make sure you always backup your custom configs.
     - `Thorium.coznix`: Coznix, the Fallen Beholder has been defeated.
     - `Thorium.lich`: The Lich has been defeated.
     - `Thorium.abyssion`: Abyssion, The Forgotten One has been defeated.
-    - `Thorium.ragnarok`: The Ragnarök has been defeated.
+    - `Thorium.ragnarok`: The Primordials have been defeated.
 - Note that most conditions that existed before BetterTaxes 2.0.0 will still work with current versions of BetterTaxes.
 ### Logic Gates
 - Multiple keys can be separated by a logic gate inside the same statement with "and," "or", and "not."
@@ -64,6 +64,6 @@ Make sure you always backup your custom configs.
 ## ExpertModeBoost
 - This field corresponds to the number to multiply the rent values by in expert mode worlds. By default, this is 1.5.
 ## AddCustomDialog
-- This field is a boolean (true or false) which corresponds to whether or not the new lines of dialog should be added to the Tax Collector's dialog pool. This is the only field that is not synced between the server and the client.
+- This field is a boolean (true or false) which corresponds to whether or not the new lines of dialog should be added to the Tax Collector's dialog pool.
 ## EnableAutoCollect
 - This field corresponds to whether or not the Tax Collector will automatically placed stored money into any personal storage item in his room at midnight.
