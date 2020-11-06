@@ -42,7 +42,7 @@ Make sure you always backup your custom configs.
     - `Thorium.coznix`: Coznix, the Fallen Beholder has been defeated.
     - `Thorium.lich`: The Lich has been defeated.
     - `Thorium.abyssion`: Abyssion, The Forgotten One has been defeated.
-    - `Thorium.ragnarok`: The Primordials have been defeated.
+    - `Thorium.primordials`: The Primordials have been defeated.
 - Note that most conditions that existed before BetterTaxes 2.0.0 will still work with current versions of BetterTaxes.
 ### Logic Gates
 - Multiple keys can be separated by a logic gate inside the same statement with "and," "or", and "not."
