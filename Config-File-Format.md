@@ -63,6 +63,8 @@ Make sure you always backup your custom configs.
 - This field corresponds to the maximum amount of money in copper coins that the Tax Collector can hold at one period of time. In vanilla Terraria, this is 10 gold, or 100,000 copper. Any money earned that would put the user over the cap is discarded.
 ## ExpertModeBoost
 - This field corresponds to the number to multiply the rent values by in expert mode worlds. By default, this is 1.5.
+## MasterModeBoost
+- This field corresponds to the number to multiply the rent values by in master mode worlds. By default, this is 2.0.
 ## AddCustomDialog
 - This field is a boolean (true or false) which corresponds to whether or not the new lines of dialog should be added to the Tax Collector's dialog pool.
 ## EnableAutoCollect
